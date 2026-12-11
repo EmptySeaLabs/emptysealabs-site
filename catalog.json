@@ -18,6 +18,32 @@
       ]
     },
     {
+      "category": "apps",
+      "name": "Hearography",
+      "accent": "#ff8a1a",
+      "markHtml": "<span>H</span><span class=\"e\"><i></i><i></i><i></i></span><span>AR</span>",
+      "blurb": "Your listening, on cassette. Keep your listening history on your iPhone, revisit favorite songs, and discover new music with Apple Music.",
+      "status": {
+        "label": "iPhone · free on the App Store"
+      },
+      "links": [
+        {
+          "style": "app-store",
+          "href": "https://apps.apple.com/app/id6840467847"
+        },
+        {
+          "style": "button",
+          "label": "Visit hearography.app",
+          "href": "https://hearography.app"
+        },
+        {
+          "style": "text",
+          "label": "Support",
+          "href": "https://hearography.app/support/"
+        }
+      ]
+    },
+    {
       "category": "games",
       "name": "Holey Golf",
       "accent": "#7ddc6a",
